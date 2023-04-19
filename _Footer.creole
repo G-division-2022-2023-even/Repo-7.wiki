@@ -1,9 +1,2 @@
-|##electricronic components** |**mechanical components**|
-|Micro controller|Glue|
-|servo motors|soldering|
-|sensors|screws|
-||nuts and bolts|
-|| |
-|||
-|||
+
 
