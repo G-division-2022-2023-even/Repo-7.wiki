@@ -15,3 +15,4 @@ Information gathering.
 |4|Jumper wires|y||It is used to connect different electrical components|
 |5|5v Adaptor|y||It is used to provide power sully to electronic components|
 |6|Scrwes||y|It is used to hold foam boards|
+|7|conveyor belt||y|It can use to rotate the drum |
