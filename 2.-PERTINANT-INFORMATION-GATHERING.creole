@@ -5,12 +5,10 @@
 |3|DC motor| They are commonly used in robotic applications instead of AC motors|https://www.automate.org/blogs/benefits-of-dc-motors-and-why-they-re-great-for-robotics||
 |4|TDA2030 audio amplifier| It is used to reproduce input audio signals at sound-producing output elements|https://www.hnhcart.com/blogs/sensors-modules/tda2030-audio-amplifier||
 |5|Perfboard|Perfboard is a material for prototyping electronic circuits (also called DOT PCB).|https://www.digikey.com/en/maker/blogs/2022/start-building-cleaner-perfboard-projects-using-these-simple-tips||
-Information gathering.
-|Serial no.|Components|Electrical|Mechanical|Application|
-|1|Micro controller|y||Micro controller is used to controller all other electronic devices like servo motors and Dc motors.|
-|2|Dc motor|y||Dc motor used to rotate blade to mix the things (like cement, sand, stone).|
-|3|Servo motor|y||It is used in working mechanism of flaps.|
-|4|Jumper wires|y||It is used to connect different electrical components.|
-|5|5 volt Adaptor|y||It is used to provide power supply to electronic components.|
-|6|Screws||y|It is used to hold foam boards.|
-|7|Conveyor belt||y|It can use to rotate the drum.|
+|6|Micro controller|Micro controller is used to controller all other electronic devices like servo motors and Dc motors.|
+|7|Dc motor|Dc motor used to rotate blade to mix the things (like cement, sand, stone).|
+|8|Servo motor|It is used in working mechanism of flaps.|
+|9|Jumper wires|It is used to connect different electrical components.|
+|10|5 volt Adaptor|It is used to provide power supply to electronic components.|
+|11|Screws|It is used to hold foam boards.|
+|12|Conveyor belt|It can use to rotate the drum.|
