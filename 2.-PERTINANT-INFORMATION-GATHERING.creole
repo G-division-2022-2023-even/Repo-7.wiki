@@ -5,12 +5,12 @@
 |3|DC motor| They are commonly used in robotic applications instead of AC motors|https://www.automate.org/blogs/benefits-of-dc-motors-and-why-they-re-great-for-robotics|
 |4|TDA2030 audio amplifier| It is used to reproduce input audio signals at sound-producing output elements|https://www.hnhcart.com/blogs/sensors-modules/tda2030-audio-amplifier|
 |5|Perfboard|Perfboard is a material for prototyping electronic circuits (also called DOT PCB).|https://www.digikey.com/en/maker/blogs/2022/start-building-cleaner-perfboard-projects-using-these-simple-tips|
-|6|Micro controller|Micro controller is used to controller all other electronic devices like servo motors and Dc motors.|
-|7|Dc motor|Dc motor used to rotate blade to mix the things (like cement, sand, stone).||
-|8|Servo motor|It is used in working mechanism of flaps.||
-|9|Jumper wires|It is used to connect different electrical components.||
-|10|5 volt Adaptor|It is used to provide power supply to electronic components.||
-|11|Screws|It is used to hold foam boards.||
-|12|Conveyor belt|It can use to rotate the drum.||
+|6|Micro controller|Micro controller is used to controller all other electronic devices like servo motors and Dc motors.|https://docs.arduino.cc/learn/starting-guide/whats-arduino|
+|7|Dc motor|Dc motor used to rotate blade to mix the things (like cement, sand, stone).|https://www.iqsdirectory.com/articles/electric-motor/dc-motors.html#:~:text=A%20DC%20motor%20or%20direct,is%20created%20in%20its%20stator.|
+|8|Servo motor|It is used in working mechanism of flaps.|https://circuitdigest.com/article/servo-motor-working-and-basics|
+|9|Jumper wires|It is used to connect different electrical components.|https://blog.sparkfuneducation.com/what-is-jumper-wire|
+|10|5 volt Adaptor|It is used to provide power supply to electronic components.|https://www.sunelectronics.co.in/5V-2A-DC-Power-Supply-Adapter|
+|11|Screws|It is used to hold foam boards.|https://eschooltoday.com/learn/the-screw/|
+|12|Conveyor belt|It can use to rotate the drum.|https://www.iqsdirectory.com/articles/conveyors/belt-conveyors.html#:~:text=What%20is%20a%20Belt%20Conveyor,the%20items%20using%20a%20belt.|
 |13|DC motor|They are commonly used in robotic applications instead of AC motors|https://www.automate.org/blogs/benefits-of-dc-motors-and-why-they-re-great-for-robotics|
 |14|TDA2030 audio amplifier|It is used to reproduce input audio signals at sound-producing output elements|https://www.hnhcart.com/blogs/sensors-modules/tda2030-audio-amplifier|
